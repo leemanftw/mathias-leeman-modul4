@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boka rum på Nordic Lodge. Jämför enkelrum, dubbelrum och fjällsvit.">
+  <title>Boka | Nordic Lodge</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Nordic Lodge</a>
+
+      <button class="hamburger" id="hamburger-btn" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Huvudmeny">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Start</a></li>
+          <li><a href="boka.html" class="nav-link active" aria-current="page">Boka</a></li>
+          <li><a href="aktiviteter.html" class="nav-link">Aktiviteter</a></li>
+          <li><a href="hitta.html" class="nav-link">Hitta</a></li>
+          <li><a href="kontakta.html" class="nav-link">Kontakta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Boka din vistelse</h1>
+        <p>Fyll i datum, antal gäster och rumstyp för att skicka en bokningsförfrågan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form id="booking-form" class="form-card" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="checkin">Incheckning</label>
+              <input type="date" id="checkin" name="checkin" required>
+            </div>
+            <div class="form-group">
+              <label for="checkout">Utcheckning</label>
+              <input type="date" id="checkout" name="checkout" required>
+            </div>
+            <div class="form-group">
+              <label for="guests">Antal gäster</label>
+              <select id="guests" name="guests">
+                <option value="1">1 gäst</option>
+                <option value="2" selected>2 gäster</option>
+                <option value="3">3 gäster</option>
+                <option value="4">4 gäster</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="room-type">Rumstyp</label>
+              <select id="room-type" name="room-type">
+                <option value="enkelrum">Enkelrum (1 190 kr/natt)</option>
+                <option value="dubbelrum" selected>Dubbelrum (1 690 kr/natt)</option>
+                <option value="svit">Fjällsvit (2 890 kr/natt)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="full-name">Namn</label>
+              <input type="text" id="full-name" name="full-name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-post</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Skicka bokning</button>
+          <p id="booking-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Rumstyper</h2>
+        <div class="room-list">
+          <article class="room-row">
+            <img src="images/enkelrum.webp" alt="Enkelrum på Nordic Lodge" width="400" height="260" loading="lazy">
+            <div>
+              <h3>Enkelrum – 18 m²</h3>
+              <p>Anpassat för soloresenärer med frukostbuffé och arbetsplats.</p>
+              <p class="price">1 190 kr / natt</p>
+            </div>
+          </article>
+          <article class="room-row">
+            <img src="images/dubbelrum.webp" alt="Dubbelrum på Nordic Lodge" width="400" height="260" loading="lazy">
+            <div>
+              <h3>Dubbelrum – 28 m²</h3>
+              <p>Bekvämt rum för två med utsikt över fjällsluttningen.</p>
+              <p class="price">1 690 kr / natt</p>
+            </div>
+          </article>
+          <article class="room-row">
+            <img src="images/svit.webp" alt="Fjällsvit på Nordic Lodge" width="400" height="260" loading="lazy">
+            <div>
+              <h3>Fjällsvit – 48 m²</h3>
+              <p>Vardagsrumsdel, balkong och tillgång till relaxavdelningen.</p>
+              <p class="price">2 890 kr / natt</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Nordic Lodge</h2>
+        <p>Fjällvägen 1, 837 52 Fjällby</p>
+      </div>
+      <div>
+        <h2>Sidor</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="boka.html">Boka</a></li>
+          <li><a href="aktiviteter.html">Aktiviteter</a></li>
+          <li><a href="hitta.html">Hitta</a></li>
+          <li><a href="kontakta.html">Kontakta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <p>Telefon: 0647-123 45<br>E-post: info@nordiclodge.se</p>
+      </div>
+    </div>
+    <p class="footer-bottom">2026 Nordic Lodge</p>
+  </footer>
+</body>
+</html>
